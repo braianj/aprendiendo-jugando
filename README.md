@@ -2,7 +2,7 @@
 
 **[Play in your browser](https://braianj.github.io/aprendiendo-jugando/)** · [Pet](https://braianj.github.io/aprendiendo-jugando/mascota/) · [Sticker album](https://braianj.github.io/aprendiendo-jugando/album/) · [Saved progress](https://braianj.github.io/aprendiendo-jugando/historial/) · [Guide for adults](https://braianj.github.io/aprendiendo-jugando/adultos/)
 
-Aprendiendo Jugando is a collection of **27 educational games in Argentine Spanish** for primary school children. Players learn by doing things like making change, programming a robot and moving the hands of a clock. Each game has eight adaptive levels, for 216 levels across 8 worlds. There are no timers, lives, ads or sign-ups.
+Aprendiendo Jugando is a collection of **32 educational games in Argentine Spanish** for primary school children. Players learn by doing things like making change, programming a robot and moving the hands of a clock. Each game has eight adaptive levels, for 256 levels across 9 worlds. There are no timers, lives, ads or sign-ups.
 
 ## Start playing
 
@@ -44,6 +44,11 @@ Three consecutive rounds without a mistake move you up one level. When a game ge
 | Vida cotidiana | [Supermercado](https://braianj.github.io/aprendiendo-jugando/juegos/supermercado/) | Compare prices and fill the shopping list within budget. |
 | Vida cotidiana | [Mi alcancía](https://braianj.github.io/aprendiendo-jugando/juegos/alcancia/) | Set aside an expense each week and save enough for a goal. |
 | Vida cotidiana | [Educación vial](https://braianj.github.io/aprendiendo-jugando/juegos/vial/) | Cross with an adult in a simulation using the crosswalk, pedestrian signal and traffic checks. |
+| Ciencias naturales | [El cuerpo humano](https://braianj.github.io/aprendiendo-jugando/juegos/cuerpo/) | Locate organs on a body diagram and connect them to their functions. |
+| Ciencias naturales | [Sistema solar](https://braianj.github.io/aprendiendo-jugando/juegos/planetas/) | Place the planets in order of increasing distance from the Sun. |
+| Ciencias naturales | [Ciclo del agua](https://braianj.github.io/aprendiendo-jugando/juegos/agua/) | Guide a drop through evaporation, condensation, rain, freezing and melting. |
+| Ciencias naturales | [Hábitats](https://braianj.github.io/aprendiendo-jugando/juegos/habitats/) | Return animals to suitable habitats and learn how they live there. |
+| Ciencias naturales | [Reciclaje](https://braianj.github.io/aprendiendo-jugando/juegos/reciclaje/) | Sort clean recyclables, compost ingredients and household waste. |
 
 The map uses simplified boundaries from Argentina’s Instituto Geográfico Nacional. Flags are simplified for painting and recognition. The adult guide links to the educational materials behind the activities.
 
@@ -62,7 +67,7 @@ Clothing counts each distinct game and level you complete once. Winning the firs
 
 Select an unlocked item in **Vestidor** to put it on. Select it again to take it off. Items worn in the same place replace each other.
 
-**Mi álbum** has 119 collectible stickers. Most games award a new sticker every two wins until their collection is complete. Provincias and Banderas award stickers for places or flags in the round that you have yet to collect. Select a sticker to read its fact.
+**Mi álbum** has 124 collectible stickers. Most games award a new sticker every two wins until their collection is complete. Provincias and Banderas award stickers for places or flags in the round that you have yet to collect. Select a sticker to read its fact.
 
 ## Playing on a TV
 
