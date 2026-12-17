@@ -1,0 +1,1 @@
+import{t as e}from"./View.Cui7TNbr.js";import{t}from"./jsx-runtime.CgW-TI1f.js";var n=t();function r(){return n.jsx(e,{kind:`distancias`})}export{r as default};
