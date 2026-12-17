@@ -1,0 +1,1 @@
+function e(e=``){let t=`/aprendiendo-jugando`.replace(/\/$/,``);return`${t}/${e}${t&&e?`/`:``}`}export{e as t};
