@@ -6,8 +6,10 @@ Aprendiendo Jugando is a collection of **37 educational games in Argentine Spani
 
 ## Start playing
 
-1. Pick a game on the home screen. You can also choose a pet first under **Elegí tu mascota**.
-2. Follow the instruction at the top. The light bulb gives a hint.
+On a phone or tablet, open **Guardar en el celular o tablet** at the bottom of the home screen for instructions on adding a home screen shortcut. Playing requires a connection.
+
+1. Choose a grade (1–7) for suggested games and starting levels, or browse all games. Changing grades preserves levels already saved. You can also choose a pet first under **Elegí tu mascota**.
+2. Start with the level-one example. Reopen **Cómo jugar** for instructions or use the level button to change difficulty at any time. The light bulb gives a hint.
 3. Try again after a mistake. When you solve the round, choose **Otra más** to keep playing or **Mi mascota** to use your rewards.
 4. Use the house button to return home. Each game remembers its own level.
 
@@ -44,8 +46,8 @@ Three consecutive rounds without a mistake move you up one level. When a game ge
 | Vida cotidiana | [Supermercado](https://braianj.github.io/aprendiendo-jugando/juegos/supermercado/) | Compare prices and fill the shopping list within budget. |
 | Vida cotidiana | [Mi alcancía](https://braianj.github.io/aprendiendo-jugando/juegos/alcancia/) | Set aside an expense each week and save enough for a goal. |
 | Vida cotidiana | [Educación vial](https://braianj.github.io/aprendiendo-jugando/juegos/vial/) | Cross with an adult in a simulation using the crosswalk, pedestrian signal and traffic checks. |
-| Ciencias naturales | [El cuerpo humano](https://braianj.github.io/aprendiendo-jugando/juegos/cuerpo/) | Locate organs on a body diagram and connect them to their functions. |
-| Ciencias naturales | [Sistema solar](https://braianj.github.io/aprendiendo-jugando/juegos/planetas/) | Place the planets in order of increasing distance from the Sun. |
+| Ciencias naturales | [El cuerpo humano](https://braianj.github.io/aprendiendo-jugando/juegos/cuerpo/) | Match highlighted organs to names, then identify them from their functions. |
+| Ciencias naturales | [Sistema solar](https://braianj.github.io/aprendiendo-jugando/juegos/planetas/) | Order planets, compare distances, identify planets from clues and fill gaps between neighbors. |
 | Ciencias naturales | [Ciclo del agua](https://braianj.github.io/aprendiendo-jugando/juegos/agua/) | Guide a drop through evaporation, condensation, rain, freezing and melting. |
 | Ciencias naturales | [Hábitats](https://braianj.github.io/aprendiendo-jugando/juegos/habitats/) | Return animals to suitable habitats and learn how they live there. |
 | Ciencias naturales | [Reciclaje](https://braianj.github.io/aprendiendo-jugando/juegos/reciclaje/) | Sort clean recyclables, compost ingredients and household waste. |
@@ -94,8 +96,8 @@ Some TVs use arrow keys for their own menus. If the highlight does not move, con
 
 Progress is stored in the browser on the current device, profile and site address. The app has no player accounts, analytics or cloud synchronization. Clearing site data, closing a private browsing session or changing browsers can leave you without your saved game. Back up before switching devices or moving from a private address to GitHub Pages.
 
-1. On the original device, open **Mi historial** at the address where you played. Choose **Copiar partida** or **Descargar código** to save a text file.
-2. On the destination device, open [Mi historial](https://braianj.github.io/aprendiendo-jugando/historial/). Paste the entire code, including `AJ1-`. If you downloaded a file, open it and copy its contents.
+1. On the original device, open **Mi historial** at the address where you played. Choose **Copiar partida** or **Guardar archivo** to save a text file.
+2. On the destination device, open [Mi historial](https://braianj.github.io/aprendiendo-jugando/historial/). Paste the entire code, including `AJ1-`. For a downloaded save, select **Abrir archivo** and choose the text file.
 3. Choose **Revisar código**. Check the wins, sticker count and pet before continuing.
 4. Choose **Usar esta partida** to replace the destination save. **Cancelar** leaves it unchanged. To undo a replacement, choose **Recuperar anterior** and confirm.
 
