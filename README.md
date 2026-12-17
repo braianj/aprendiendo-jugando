@@ -2,7 +2,7 @@
 
 **[Play in your browser](https://braianj.github.io/aprendiendo-jugando/)** · [Pet](https://braianj.github.io/aprendiendo-jugando/mascota/) · [Sticker album](https://braianj.github.io/aprendiendo-jugando/album/) · [Saved progress](https://braianj.github.io/aprendiendo-jugando/historial/) · [Guide for adults](https://braianj.github.io/aprendiendo-jugando/adultos/)
 
-Aprendiendo Jugando is a collection of **22 educational games in Argentine Spanish** for primary school children. Players learn by doing things like making change, programming a robot and moving the hands of a clock. Each game has eight adaptive levels, for 176 levels across 7 worlds. There are no timers, lives, ads or sign-ups.
+Aprendiendo Jugando is a collection of **27 educational games in Argentine Spanish** for primary school children. Players learn by doing things like making change, programming a robot and moving the hands of a clock. Each game has eight adaptive levels, for 216 levels across 8 worlds. There are no timers, lives, ads or sign-ups.
 
 ## Start playing
 
@@ -39,6 +39,11 @@ Three consecutive rounds without a mistake move you up one level. When a game ge
 | Inglés | [Palabras en inglés](https://braianj.github.io/aprendiendo-jugando/juegos/vocabulario/) | Match English words with pictures across eight themes. |
 | Inglés | [Palabra secreta](https://braianj.github.io/aprendiendo-jugando/juegos/escucha/) | Memorize a word, hide it and find the matching picture. |
 | Inglés | [Mis primeras frases](https://braianj.github.io/aprendiendo-jugando/juegos/frases/) | Build sentences in English using the Spanish meaning and an illustrated clue. |
+| Vida cotidiana | [Calendario](https://braianj.github.io/aprendiendo-jugando/juegos/calendario/) | Move between months and count days on a calendar with Argentine seasons. |
+| Vida cotidiana | [Pequeño chef](https://braianj.github.io/aprendiendo-jugando/juegos/chef/) | Measure ingredients in whole, half and quarter cups. Each completed recipe earns a meal for your pet. |
+| Vida cotidiana | [Supermercado](https://braianj.github.io/aprendiendo-jugando/juegos/supermercado/) | Compare prices and fill the shopping list within budget. |
+| Vida cotidiana | [Mi alcancía](https://braianj.github.io/aprendiendo-jugando/juegos/alcancia/) | Set aside an expense each week and save enough for a goal. |
+| Vida cotidiana | [Educación vial](https://braianj.github.io/aprendiendo-jugando/juegos/vial/) | Cross with an adult in a simulation using the crosswalk, pedestrian signal and traffic checks. |
 
 The map uses simplified boundaries from Argentina’s Instituto Geográfico Nacional. Flags are simplified for painting and recognition. The adult guide links to the educational materials behind the activities.
 
@@ -57,7 +62,7 @@ Clothing counts each distinct game and level you complete once. Winning the firs
 
 Select an unlocked item in **Vestidor** to put it on. Select it again to take it off. Items worn in the same place replace each other.
 
-**Mi álbum** has 114 collectible stickers. Most games award a new sticker every two wins until their collection is complete. Provincias and Banderas award stickers for places or flags in the round that you have yet to collect. Select a sticker to read its fact.
+**Mi álbum** has 119 collectible stickers. Most games award a new sticker every two wins until their collection is complete. Provincias and Banderas award stickers for places or flags in the round that you have yet to collect. Select a sticker to read its fact.
 
 ## Playing on a TV
 
