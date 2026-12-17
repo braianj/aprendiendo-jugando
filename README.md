@@ -1,0 +1,84 @@
+# Aprendiendo Jugando
+
+**[Play in your browser](https://braianj.github.io/aprendiendo-jugando/)** · [Pet](https://braianj.github.io/aprendiendo-jugando/mascota/) · [Sticker album](https://braianj.github.io/aprendiendo-jugando/album/) · [Saved progress](https://braianj.github.io/aprendiendo-jugando/historial/) · [Guide for adults](https://braianj.github.io/aprendiendo-jugando/adultos/)
+
+Aprendiendo Jugando is a collection of **14 educational games in Argentine Spanish** for primary school children. Players learn by doing things like making change, programming a robot and moving the hands of a clock. Each game has eight adaptive levels, for 112 levels across five worlds. There are no timers, lives, ads or sign-ups.
+
+## Start playing
+
+1. Pick a game on the home screen. You can also choose a pet first under **Elegí tu mascota**.
+2. Follow the instruction at the top. The light bulb gives a hint. If your browser offers a local Spanish voice, the speech button reads the instruction aloud.
+3. Try again after a mistake. When you solve the round, choose **Otra más** to keep playing or **Mi mascota** to use your rewards.
+4. Use the house button to return home. Each game remembers its own level.
+
+Three consecutive rounds without a mistake move you up one level. When a game gets difficult, repeated mistakes can bring the next round down a level. To practice a specific level, add `?nivel=1` through `?nivel=8` to a game address. Try [El reloj at level 5](https://braianj.github.io/aprendiendo-jugando/juegos/reloj/?nivel=5) to practice seconds. Wins in a selected level also affect saved progress.
+
+## Game guide
+
+| World | Game | What to do |
+| --- | --- | --- |
+| Números | [Kiosco](https://braianj.github.io/aprendiendo-jugando/juegos/kiosco/) | Combine bills and coins to pay the exact price or give change after a purchase. |
+| Números | [Huerta](https://braianj.github.io/aprendiendo-jugando/juegos/huerta/) | Plant equal rows of vegetables, turn the grid and connect repeated addition with multiplication. |
+| Números | [Reparto](https://braianj.github.io/aprendiendo-jugando/juegos/reparto/) | Share treats equally among animals and set the remainder aside. |
+| Argentina y el mundo | [Provincias](https://braianj.github.io/aprendiendo-jugando/juegos/provincias/) | Place pieces or locate named jurisdictions on a map of Argentina. Start with a region and work up to all 24 jurisdictions. |
+| Argentina y el mundo | [Banderas](https://braianj.github.io/aprendiendo-jugando/juegos/banderas/) | Paint flag sections, match flags to countries and identify countries by their flags. |
+| Música | [Melodías](https://braianj.github.io/aprendiendo-jugando/juegos/melodias/) | Listen and repeat sequences of three to ten notes using the piano keys. |
+| Música | [Notas](https://braianj.github.io/aprendiendo-jugando/juegos/notas/) | Read a note on the treble staff and play it. A missed note appears beside the target for comparison. |
+| Lógica | [Robot](https://braianj.github.io/aprendiendo-jugando/juegos/robot/) | Plan a path to the star using turns, forward steps and repeated commands. |
+| Lógica | [Patrones](https://braianj.github.io/aprendiendo-jugando/juegos/patrones/) | Fill a gap in a repeating pattern, a growing group or a number sequence. |
+| Lógica | [Sudoku de frutas](https://braianj.github.io/aprendiendo-jugando/juegos/sudoku/) | Complete a 4 × 4 or 6 × 6 board without repeating fruit in a row, column or box. |
+| Tiempo y medidas | [El reloj](https://braianj.github.io/aprendiendo-jugando/juegos/reloj/) | Select a hand and tap the dial or use the plus and minus buttons. Practice hours, minutes, seconds and elapsed time. |
+| Tiempo y medidas | [Distancias](https://braianj.github.io/aprendiendo-jugando/juegos/distancias/) | Combine distances to reach the flag using centimeters, meters and kilometers. |
+| Tiempo y medidas | [La balanza](https://braianj.github.io/aprendiendo-jugando/juegos/pesos/) | Add weights to balance the shopping bag using grams and kilograms. |
+| Tiempo y medidas | [La jarra](https://braianj.github.io/aprendiendo-jugando/juegos/litros/) | Fill a measuring jug to the marked line using liters and milliliters. |
+
+The map uses simplified boundaries from Argentina’s Instituto Geográfico Nacional. Flags are simplified for painting and recognition. The adult guide links to the educational materials behind the activities.
+
+## Pets and rewards
+
+Choose a **cat, dog, rabbit or fox**. Each win earns one meal, including repeat wins and victories earned before choosing a pet. Select **Dar de comer** to feed your pet and watch it grow. Switching animals keeps your meals, growth and wardrobe.
+
+Clothing counts each distinct game and level you complete once. Winning the first level of Kiosco twice earns two meals and one wardrobe credit. Winning the first level of Huerta next adds another credit.
+
+| Levels completed | Wardrobe item | Levels completed | Wardrobe item |
+| ---: | --- | ---: | --- |
+| 1 | Pañuelo (scarf) | 8 | Remera (shirt) |
+| 2 | Moño (bow) | 12 | Corona (crown) |
+| 3 | Gorra (cap) | 18 | Medalla (medal) |
+| 5 | Anteojos (glasses) | 25 | Gorro de fiesta (party hat) |
+
+Select an unlocked item in **Vestidor** to put it on. Select it again to take it off. Items worn in the same place replace each other.
+
+**Mi álbum** has 106 collectible stickers. Most games award a new sticker every two wins until their collection is complete. Provincias and Banderas award stickers for places or flags in the round that you have yet to collect. Select a sticker to read its fact.
+
+## Playing on a TV
+
+Open [the game](https://braianj.github.io/aprendiendo-jugando/) in the TV browser. Press an arrow to highlight a control, move with the arrows and press **OK** or **Enter** to select it. The house button returns home. Escape and supported Back keys also return home from a game.
+
+Some TVs use arrow keys for their own menus. If the highlight does not move, connect a keyboard or mirror a phone or computer screen and play from that device. Mirroring keeps the same saved game. Opening the site directly on the TV gives it a separate save.
+
+## Keep or move a saved game
+
+Progress is stored in the browser on the current device, profile and site address. The app has no player accounts, analytics or cloud synchronization. Clearing site data, closing a private browsing session or changing browsers can leave you without your saved game. Back up before switching devices or moving from a private address to GitHub Pages.
+
+1. On the original device, open **Mi historial** at the address where you played. Choose **Copiar partida** or **Descargar código** to save a text file.
+2. On the destination device, open [Mi historial](https://braianj.github.io/aprendiendo-jugando/historial/). Paste the entire code, including `AJ1-`. If you downloaded a file, open it and copy its contents.
+3. Choose **Revisar código**. Check the wins, sticker count and pet before continuing.
+4. Choose **Usar esta partida** to replace the destination save. **Cancelar** leaves it unchanged. To undo a replacement, choose **Recuperar anterior** and confirm.
+
+The code is an unencrypted snapshot of levels, game statistics, stickers, pet progress and settings. Keep it private. Importing replaces the destination save. Back up both games first if you want to keep both histories. Later wins stay on the device where you play until you transfer another copy.
+
+## Repository and hosting
+
+This repository contains the compiled static site built with Astro, React and TypeScript. GitHub Pages serves the root of the `gh-pages` branch at `/aprendiendo-jugando/`. The source project and players’ saved games are kept separately.
+
+To preview this published build locally, run the following commands from a directory where you want to clone the repository. The directory name preserves the path used by the compiled assets.
+
+```sh
+git clone git@github.com:braianj/aprendiendo-jugando.git aprendiendo-jugando
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Open [the local preview](http://127.0.0.1:8000/aprendiendo-jugando/). Run the server from the parent directory and keep the trailing slash in the URL.
+
+For future releases, build the separate source project with `PUBLIC_BASE=/aprendiendo-jugando npm run build`. Publish the contents of `.cache/web/` at this branch’s root. Preserve `README.md` and `.nojekyll` so the documentation remains available and Pages serves the `_astro/` assets. Check the [deployment status](https://github.com/braianj/aprendiendo-jugando/actions) and open a game directly after publication.
