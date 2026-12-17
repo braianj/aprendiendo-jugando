@@ -2,7 +2,7 @@
 
 **[Play in your browser](https://braianj.github.io/aprendiendo-jugando/)** · [Pet](https://braianj.github.io/aprendiendo-jugando/mascota/) · [Sticker album](https://braianj.github.io/aprendiendo-jugando/album/) · [Saved progress](https://braianj.github.io/aprendiendo-jugando/historial/) · [Guide for adults](https://braianj.github.io/aprendiendo-jugando/adultos/)
 
-Aprendiendo Jugando is a collection of **19 educational games in Argentine Spanish** for primary school children. Players learn by doing things like making change, programming a robot and moving the hands of a clock. Each game has eight adaptive levels, for 152 levels across 6 worlds. There are no timers, lives, ads or sign-ups.
+Aprendiendo Jugando is a collection of **22 educational games in Argentine Spanish** for primary school children. Players learn by doing things like making change, programming a robot and moving the hands of a clock. Each game has eight adaptive levels, for 176 levels across 7 worlds. There are no timers, lives, ads or sign-ups.
 
 ## Start playing
 
@@ -36,6 +36,9 @@ Three consecutive rounds without a mistake move you up one level. When a game ge
 | Lengua | [Detective de errores](https://braianj.github.io/aprendiendo-jugando/juegos/detective/) | Find a misspelled word and repair it in the sentence. |
 | Lengua | [Sopa de letras](https://braianj.github.io/aprendiendo-jugando/juegos/sopa/) | Find words by category using their first and last letters. |
 | Lengua | [Sílabas saltarinas](https://braianj.github.io/aprendiendo-jugando/juegos/silabas/) | Mark syllable breaks and clap along. |
+| Inglés | [Palabras en inglés](https://braianj.github.io/aprendiendo-jugando/juegos/vocabulario/) | Match English words with pictures across eight themes. |
+| Inglés | [Escuchá y señalá](https://braianj.github.io/aprendiendo-jugando/juegos/escucha/) | Listen to English words and pick the matching pictures. Text is available without a local English voice. |
+| Inglés | [Mis primeras frases](https://braianj.github.io/aprendiendo-jugando/juegos/frases/) | Build sentences in English using the Spanish meaning and an illustrated clue. |
 
 The map uses simplified boundaries from Argentina’s Instituto Geográfico Nacional. Flags are simplified for painting and recognition. The adult guide links to the educational materials behind the activities.
 
@@ -54,7 +57,7 @@ Clothing counts each distinct game and level you complete once. Winning the firs
 
 Select an unlocked item in **Vestidor** to put it on. Select it again to take it off. Items worn in the same place replace each other.
 
-**Mi álbum** has 111 collectible stickers. Most games award a new sticker every two wins until their collection is complete. Provincias and Banderas award stickers for places or flags in the round that you have yet to collect. Select a sticker to read its fact.
+**Mi álbum** has 114 collectible stickers. Most games award a new sticker every two wins until their collection is complete. Provincias and Banderas award stickers for places or flags in the round that you have yet to collect. Select a sticker to read its fact.
 
 ## Playing on a TV
 
