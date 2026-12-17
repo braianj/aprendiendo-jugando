@@ -63,7 +63,9 @@ Choose a **cat, dog, rabbit or fox**. Each win earns one meal, including repeat 
 
 **Mi casa** starts in the garden. The kitchen opens after four distinct levels, the bedroom after seven and the living room after eleven. Each room has two decorations. The lock shows how many distinct levels you need. Select an item to place or remove it. In the kitchen, **Preparar comida** opens Pequeño chef. Each correct recipe earns a meal. The selected room and its decorations travel with your save code.
 
-To try everything without playing, append `?prueba=1` to the pet page address. This temporary mode starts with a cat, 100 meals and all rooms, clothing and decorations. **Dar 5 comidas** speeds up growth. **Reiniciar prueba** resets the preview. Leaving or reloading discards the experiment and keeps your real progress intact.
+The pet changes at 5, 15, 30, 50, 75 and 100 meals. Look for new markings, a different expression, stars and wings. At 100 meals the pet reaches full size. Every 25 meals after that it cycles through cosmic colors. The bar below the pet tracks the next change. Meals already recorded in your save count automatically.
+
+To try everything without playing, append `?prueba=1` to the pet page address. This temporary mode starts with a cat, 100 meals and all rooms, clothing and decorations. **Dar 5 comidas** speeds up growth. When you run out, **Sumar 100 comidas** refills the preview pantry. **Reiniciar prueba** resets the preview. Leaving or reloading discards the experiment and keeps your real progress intact.
 
 Clothing counts each distinct game and level you complete once. Winning the first level of Kiosco twice earns two meals and one wardrobe credit. Winning the first level of Huerta next adds another credit.
 
