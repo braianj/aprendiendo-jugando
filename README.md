@@ -22,7 +22,7 @@ Three consecutive rounds without a mistake move you up one level. When a game ge
 | Números | [Reparto](https://braianj.github.io/aprendiendo-jugando/juegos/reparto/) | Share treats equally among animals and set the remainder aside. |
 | Argentina y el mundo | [Provincias](https://braianj.github.io/aprendiendo-jugando/juegos/provincias/) | Place pieces or locate named jurisdictions on a map of Argentina. Start with a region and work up to all 24 jurisdictions. |
 | Argentina y el mundo | [Banderas](https://braianj.github.io/aprendiendo-jugando/juegos/banderas/) | Paint flag sections, match flags to countries and identify countries by their flags. |
-| Música | [Melodías](https://braianj.github.io/aprendiendo-jugando/juegos/melodias/) | Listen and repeat sequences of three to ten notes using the piano keys. |
+| Música | [Melodías](https://braianj.github.io/aprendiendo-jugando/juegos/melodias/) | Watch the illuminated keys and repeat sequences of three to ten notes using the piano keys. |
 | Música | [Notas](https://braianj.github.io/aprendiendo-jugando/juegos/notas/) | Read a note on the treble staff and play it. A missed note appears beside the target for comparison. |
 | Lógica | [Robot](https://braianj.github.io/aprendiendo-jugando/juegos/robot/) | Plan a path to the star using turns, forward steps and repeated commands. |
 | Lógica | [Patrones](https://braianj.github.io/aprendiendo-jugando/juegos/patrones/) | Fill a gap in a repeating pattern, a growing group or a number sequence. |
@@ -61,9 +61,13 @@ The map uses simplified boundaries from Argentina’s Instituto Geográfico Naci
 
 Choose a **cat, dog, rabbit or fox**. Each win earns one meal, including repeat wins and victories earned before choosing a pet. Select **Dar de comer** to feed your pet and watch it grow. Switching animals keeps your meals, growth and wardrobe.
 
+Games start in silence, including when opening a save from before this setting was introduced. The speaker button enables quiet notes in the two music games and remembers the choice. All games work without sound. Tapping controls, winning and making a mistake have no sound effects. In Melodías, use **Ver melodía** to watch the keys light up. Replay is always optional.
+
 **Mi casa** starts in the garden. The kitchen opens after four distinct levels, the bedroom after seven and the living room after eleven. Each room has two decorations. The lock shows how many distinct levels you need. Select an item to place or remove it. In the kitchen, **Preparar comida** opens Pequeño chef. Each correct recipe earns a meal. The selected room and its decorations travel with your save code.
 
-The pet changes at 5, 15, 30, 50, 75 and 100 meals. Look for new markings, a different expression, stars and wings. At 100 meals the pet reaches full size. Every 25 meals after that it cycles through cosmic colors. The bar below the pet tracks the next change. Meals already recorded in your save count automatically.
+After a win, the reward link remembers the game and level. Use **Volver a** or **Seguir jugando** in the pet room to start another round at that level. Supported Back keys take the same route. The home icon always returns to the catalog.
+
+Pets have seven poses, from sleeping to flying, with different expressions and proportions. Wardrobe buttons show a preview of each item. The pet changes at 5, 15, 30, 50, 75 and 100 meals. Look for new markings, a different expression, stars and wings. At 100 meals the pet reaches full size. Every 25 meals after that it cycles through cosmic colors. The bar below the pet tracks the next change. Meals already recorded in your save count automatically.
 
 To try everything without playing, append `?prueba=1` to the pet page address. This temporary mode starts with a cat, 100 meals and all rooms, clothing and decorations. **Dar 5 comidas** speeds up growth. When you run out, **Sumar 100 comidas** refills the preview pantry. **Reiniciar prueba** resets the preview. Leaving or reloading discards the experiment and keeps your real progress intact.
 
