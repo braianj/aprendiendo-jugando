@@ -1,0 +1,1 @@
+import{t as e}from"./View.D0ni1VoZ.js";import{t}from"./jsx-runtime.CgW-TI1f.js";var n=t();function r(){return n.jsx(e,{kind:`litros`})}export{r as default};

@@ -7,7 +7,7 @@ Aprendiendo Jugando is a collection of **22 educational games in Argentine Spani
 ## Start playing
 
 1. Pick a game on the home screen. You can also choose a pet first under **Elegí tu mascota**.
-2. Follow the instruction at the top. The light bulb gives a hint. If your browser offers a local Spanish voice, the speech button reads the instruction aloud.
+2. Follow the instruction at the top. The light bulb gives a hint.
 3. Try again after a mistake. When you solve the round, choose **Otra más** to keep playing or **Mi mascota** to use your rewards.
 4. Use the house button to return home. Each game remembers its own level.
 
@@ -37,7 +37,7 @@ Three consecutive rounds without a mistake move you up one level. When a game ge
 | Lengua | [Sopa de letras](https://braianj.github.io/aprendiendo-jugando/juegos/sopa/) | Find words by category using their first and last letters. |
 | Lengua | [Sílabas saltarinas](https://braianj.github.io/aprendiendo-jugando/juegos/silabas/) | Mark syllable breaks and clap along. |
 | Inglés | [Palabras en inglés](https://braianj.github.io/aprendiendo-jugando/juegos/vocabulario/) | Match English words with pictures across eight themes. |
-| Inglés | [Escuchá y señalá](https://braianj.github.io/aprendiendo-jugando/juegos/escucha/) | Listen to English words and pick the matching pictures. Text is available without a local English voice. |
+| Inglés | [Palabra secreta](https://braianj.github.io/aprendiendo-jugando/juegos/escucha/) | Memorize a word, hide it and find the matching picture. |
 | Inglés | [Mis primeras frases](https://braianj.github.io/aprendiendo-jugando/juegos/frases/) | Build sentences in English using the Spanish meaning and an illustrated clue. |
 
 The map uses simplified boundaries from Argentina’s Instituto Geográfico Nacional. Flags are simplified for painting and recognition. The adult guide links to the educational materials behind the activities.
