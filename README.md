@@ -2,7 +2,7 @@
 
 **[Play in your browser](https://braianj.github.io/aprendiendo-jugando/)** · [Pet](https://braianj.github.io/aprendiendo-jugando/mascota/) · [Sticker album](https://braianj.github.io/aprendiendo-jugando/album/) · [Saved progress](https://braianj.github.io/aprendiendo-jugando/historial/) · [Guide for adults](https://braianj.github.io/aprendiendo-jugando/adultos/)
 
-Aprendiendo Jugando is a collection of **37 educational games in Argentine Spanish** for primary school children. Players learn by doing things like making change, programming a robot and moving the hands of a clock. Each game has eight adaptive levels, for 296 levels across 10 worlds. There are no timers, lives, ads or sign-ups.
+Aprendiendo Jugando is a collection of **37 educational games in Argentine Spanish** for primary school children. Players learn by doing things like making change, programming a robot and moving the hands of a clock. Each game has eight adaptive levels, for 296 levels across 10 worlds. There are no time limits, lives, ads or sign-ups.
 
 ## Start playing
 
@@ -60,6 +60,10 @@ The map uses simplified boundaries from Argentina’s Instituto Geográfico Naci
 ## Pets and rewards
 
 Choose a **cat, dog, rabbit or fox**. Each win earns one meal, including repeat wins and victories earned before choosing a pet. Select **Dar de comer** to feed your pet and watch it grow. Switching animals keeps your meals, growth and wardrobe.
+
+**Mi casa** starts in the garden. The kitchen opens after four distinct levels, the bedroom after seven and the living room after eleven. Each room has two decorations. The lock shows how many distinct levels you need. Select an item to place or remove it. In the kitchen, **Preparar comida** opens Pequeño chef. Each correct recipe earns a meal. The selected room and its decorations travel with your save code.
+
+To try everything without playing, append `?prueba=1` to the pet page address. This temporary mode starts with a cat, 100 meals and all rooms, clothing and decorations. **Dar 5 comidas** speeds up growth. **Reiniciar prueba** resets the preview. Leaving or reloading discards the experiment and keeps your real progress intact.
 
 Clothing counts each distinct game and level you complete once. Winning the first level of Kiosco twice earns two meals and one wardrobe credit. Winning the first level of Huerta next adds another credit.
 
