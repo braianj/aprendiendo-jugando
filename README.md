@@ -2,7 +2,7 @@
 
 **[Play in your browser](https://braianj.github.io/aprendiendo-jugando/)** · [Pet](https://braianj.github.io/aprendiendo-jugando/mascota/) · [Sticker album](https://braianj.github.io/aprendiendo-jugando/album/) · [Saved progress](https://braianj.github.io/aprendiendo-jugando/historial/) · [Guide for adults](https://braianj.github.io/aprendiendo-jugando/adultos/)
 
-Aprendiendo Jugando is a collection of **32 educational games in Argentine Spanish** for primary school children. Players learn by doing things like making change, programming a robot and moving the hands of a clock. Each game has eight adaptive levels, for 256 levels across 9 worlds. There are no timers, lives, ads or sign-ups.
+Aprendiendo Jugando is a collection of **37 educational games in Argentine Spanish** for primary school children. Players learn by doing things like making change, programming a robot and moving the hands of a clock. Each game has eight adaptive levels, for 296 levels across 10 worlds. There are no timers, lives, ads or sign-ups.
 
 ## Start playing
 
@@ -49,6 +49,11 @@ Three consecutive rounds without a mistake move you up one level. When a game ge
 | Ciencias naturales | [Ciclo del agua](https://braianj.github.io/aprendiendo-jugando/juegos/agua/) | Guide a drop through evaporation, condensation, rain, freezing and melting. |
 | Ciencias naturales | [Hábitats](https://braianj.github.io/aprendiendo-jugando/juegos/habitats/) | Return animals to suitable habitats and learn how they live there. |
 | Ciencias naturales | [Reciclaje](https://braianj.github.io/aprendiendo-jugando/juegos/reciclaje/) | Sort clean recyclables, compost ingredients and household waste. |
+| Ingenio y memoria | [Memotest](https://braianj.github.io/aprendiendo-jugando/juegos/memoria/) | Flip cards to match pairs. |
+| Ingenio y memoria | [Tangram](https://braianj.github.io/aprendiendo-jugando/juegos/tangram/) | Match silhouettes by shape, orientation and size. |
+| Ingenio y memoria | [Laberintos](https://braianj.github.io/aprendiendo-jugando/juegos/laberinto/) | Navigate a maze with directional controls. |
+| Ingenio y memoria | [Rompecabezas](https://braianj.github.io/aprendiendo-jugando/juegos/rompecabezas/) | Swap tiles to rebuild a landscape. |
+| Ingenio y memoria | [Simón dice](https://braianj.github.io/aprendiendo-jugando/juegos/simon/) | Watch and repeat a sequence of symbols. |
 
 The map uses simplified boundaries from Argentina’s Instituto Geográfico Nacional. Flags are simplified for painting and recognition. The adult guide links to the educational materials behind the activities.
 
@@ -67,7 +72,7 @@ Clothing counts each distinct game and level you complete once. Winning the firs
 
 Select an unlocked item in **Vestidor** to put it on. Select it again to take it off. Items worn in the same place replace each other.
 
-**Mi álbum** has 124 collectible stickers. Most games award a new sticker every two wins until their collection is complete. Provincias and Banderas award stickers for places or flags in the round that you have yet to collect. Select a sticker to read its fact.
+**Mi álbum** has 129 collectible stickers. Most games award a new sticker every two wins until their collection is complete. Provincias and Banderas award stickers for places or flags in the round that you have yet to collect. Select a sticker to read its fact.
 
 ## Playing on a TV
 
