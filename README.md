@@ -6,7 +6,7 @@ Aprendiendo Jugando is a collection of **37 educational games in Argentine Spani
 
 ## Start playing
 
-On a phone or tablet, open **Guardar en el celular o tablet** at the bottom of the home screen for instructions on adding a home screen shortcut. Playing requires a connection.
+On a phone or tablet, open **Guardar en el celular o tablet** at the bottom of the home screen for instructions on adding a home screen shortcut. Open the shortcut once while online and wait for **Listo para jugar sin conexión**. All 37 games then work offline. Clearing browser data or storage eviction may require another download. External links require a connection.
 
 1. Choose a grade (1–7) for suggested games and starting levels, or browse all games. Changing grades preserves levels already saved. You can also choose a pet first under **Elegí tu mascota**.
 2. Start with the level-one example. Reopen **Cómo jugar** for instructions or use the level button to change difficulty at any time. The light bulb gives a hint.
